@@ -8,7 +8,7 @@ public class LedgerCrudDemo {
     public static void main(String[] args) {
         String url = "jdbc:oracle:thin:@localhost:1521:xe";
         String user = "Rohit";
-        String password = "Aniket#4573";
+        String password = "YOUR_PASSWORD";
 
         String insertSql = "INSERT INTO users (user_id, full_name, email, monthly_budget) VALUES (?, ?, ?, ?)";
         String selectSql = "SELECT user_id, full_name, email, monthly_budget FROM users";
